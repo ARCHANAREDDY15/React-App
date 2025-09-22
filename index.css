@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1b1f2a;
+  color: #ddd;
+}
+
+button {
+  background-color: #5865f2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #4752cc;
+}
+
+input[type="text"], select {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #444;
+  background-color: #2c2f44;
+  color: #eee;
+}
+
+input[type="text"]:focus, select:focus {
+  outline: none;
+  border-color: #5865f2;
+  box-shadow: 0 0 5px #5865f2;
+}
+
+.react-flow__node {
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  transition: box-shadow 0.2s ease;
+  border-radius: 12px;
+}
+
+.react-flow__node:hover {
+  box-shadow: 0 0 25px rgba(88, 101, 242, 0.7);
+}
